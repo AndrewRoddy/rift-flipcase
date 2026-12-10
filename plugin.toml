@@ -1,0 +1,5 @@
+name    = "rift-flipcase"
+version = "0.1.0"
+
+[plugin]
+entry = "init.lua"
